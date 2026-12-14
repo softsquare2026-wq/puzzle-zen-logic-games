@@ -2,7 +2,7 @@
 
 **Puzzle Zen**  
 **Operated by Soft Square Studio**  
-**Effective Date: 7th Dec 2026**
+**Effective Date: December 14, 2026**
 
 ## 1. Introduction
 
@@ -16,7 +16,9 @@ This policy applies to the Puzzle Zen mobile application and its associated serv
 
 Puzzle Zen does not require users to create an account or provide personal information such as their name, email address or phone number to access its core gameplay features.
 
-However, the Application integrates Google AdMob, a third-party advertising service that may automatically collect certain information through its advertising SDK.
+To support gameplay and offline access rules locally on your device, Puzzle Zen also checks basic device network reachability (whether the device is currently online or offline) using operating system status APIs, and stores gameplay progress, statistics, settings, purchase entitlement flags, and local Offline Credits in your device's local storage. This reachability check and locally stored gameplay data remain on your device and are not sent to Soft Square Studio servers or used for tracking.
+
+However, the Application integrates Google AdMob, a third-party advertising service that may automatically collect certain information through its advertising SDK when online.
 
 Depending on the SDK version, device settings, advertising configuration and applicable consent requirements, this information may include:
 
@@ -42,9 +44,9 @@ Information processed through Google AdMob may be used for:
 
 We do not use this information to create personal user accounts or maintain individual gameplay profiles.
 
-## 4. Advertising and Third-Party Services
+## 4. Advertising, In-App Purchases, and Third-Party Services
 
-Puzzle Zen uses **Google AdMob** to display advertisements.
+Puzzle Zen uses **Google AdMob** to display interstitial and optional rewarded advertisements for users who have not unlocked PRO.
 
 Google AdMob is operated by Google LLC and may process information collected through its SDK to provide advertising services.
 
@@ -57,6 +59,8 @@ Google maintains its own privacy practices and policies. We encourage users to r
 - Google Privacy Policy: https://policies.google.com/privacy
 - Google Advertising Technologies: https://policies.google.com/technologies/ads
 - Google AdMob: https://admob.google.com/
+
+Puzzle Zen also offers an optional one-time **PRO Unlock** non-consumable in-app purchase processed directly by Apple's App Store (StoreKit). Payment processing, billing, and purchase restoration are handled by Apple under Apple's privacy policy and terms; Soft Square Studio does not receive or store your payment card or Apple ID billing details.
 
 We do not intentionally integrate any other third-party advertising, analytics or data collection services into Puzzle Zen at launch.
 
