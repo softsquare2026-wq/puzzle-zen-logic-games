@@ -2,7 +2,7 @@
 
 **Relax. Focus. Solve.**
 
-Puzzle Zen is a calm, glass-styled collection of seven classic and modern logic puzzles for iOS & iPadOS, developed by **Soft Square Studio**.
+Puzzle Zen is a calm, glass-styled collection of six classic and modern logic puzzles for iOS & iPadOS, developed by **Soft Square Studio**.
 
 ---
 
@@ -11,7 +11,6 @@ Puzzle Zen is a calm, glass-styled collection of seven classic and modern logic 
 - **Classic Sudoku** — Fill the 9×9 grid with digits 1–9 across every row, column, and 3×3 box.
 - **Killer Sudoku** — Classic Sudoku rules combined with outlined Sum Cages (no duplicate digits per cage).
 - **Kakuro** — Crossword-style number sums where horizontal and vertical runs match their clue totals.
-- **CalciKen** — Arithmetic cage puzzles (`+`, `−`, `×`, `÷`) across 4×4 Easy, 6×6 Medium, and 9×9 Hard grids.
 - **Str8ts** — Form consecutive number runs inside white compartments separated by black blocker cells.
 - **Fillomino** — Divide the grid into connected polyomino islands matching each region's size.
 - **Vector Maze *(Premium)*** — Rotate directional arrows to trace a route from **S** to **E** through numbered checkpoints across 5×5, 6×6, and 7×7 grids.
